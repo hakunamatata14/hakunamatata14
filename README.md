@@ -12,7 +12,6 @@ I enjoy learning how systems work, identifying security weaknesses, and building
 - Interested in VAPT, penetration testing, application security, and cloud security
 - Currently learning Linux, networking, web security, and security testing
 - Working on hands-on cybersecurity projects
-- Interested in entry-level cybersecurity and security internship opportunities
 
 ## Technical Skills
 

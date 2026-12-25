@@ -23,32 +23,6 @@ I enjoy learning how systems work, identifying security weaknesses, and building
 
 **Web Technologies:** HTML, CSS, JavaScript
 
-## Cybersecurity Projects
-
-### VulnScope
-A vulnerability scanning project focused on identifying common web security issues, reviewing HTTP security headers, maintaining scan history, and generating vulnerability reports.
-
-### Password Complexity Checker
-A tool designed to evaluate password strength based on complexity and security criteria.
-
-### Network Packet Analyzer
-A project exploring network traffic and packet analysis to understand communication protocols.
-
-### Caesar Cipher
-An encryption and decryption implementation using the Caesar Cipher technique.
-
-### Pixel-Based Image Encryption
-A project exploring image encryption using pixel manipulation.
-
-## Certifications & Learning
-
-- Deloitte Cybersecurity Job Simulation
-- Mastercard Cybersecurity Job Simulation
-- Telstra Cybersecurity Job Simulation
-- Tata Group GenAI Data Analytics Job Simulation
-- Deloitte Data Analytics Job Simulation
-- Prodigy InfoTech Cybersecurity Internship
-
 ## Currently Learning
 
 - Linux and Kali Linux

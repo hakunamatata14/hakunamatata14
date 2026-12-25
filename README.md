@@ -95,6 +95,15 @@ Learn. Practice. Build. Secure.
 
 ---
 
+## 🐍 CONTRIBUTION SNAKE
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/hakunamatata14/hakunamatata14/output/github-contribution-grid-snake.svg)
+
+</div>
+---
+
 ## 🎯 CURRENT LEARNING PATH
 
 ```text
